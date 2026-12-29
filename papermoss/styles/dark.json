@@ -1,0 +1,51 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.6/theme.json",
+	"version": 3,
+	"title": "Night moss",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"slug": "base",
+					"name": "Paper",
+					"color": "#141914"
+				},
+				{
+					"slug": "surface",
+					"name": "Surface",
+					"color": "#1F261D"
+				},
+				{
+					"slug": "contrast",
+					"name": "Ink",
+					"color": "#E9EEE0"
+				},
+				{
+					"slug": "muted",
+					"name": "Muted ink",
+					"color": "#A9B49E"
+				},
+				{
+					"slug": "accent",
+					"name": "Accent",
+					"color": "#B7D47C"
+				},
+				{
+					"slug": "on-accent",
+					"name": "Text on accent",
+					"color": "#141914"
+				},
+				{
+					"slug": "highlight",
+					"name": "Highlight",
+					"color": "#3B4A21"
+				},
+				{
+					"slug": "border",
+					"name": "Line",
+					"color": "#374132"
+				}
+			]
+		}
+	}
+}

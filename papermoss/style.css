@@ -1,0 +1,469 @@
+/*
+Theme Name: Papermoss
+Theme URI: https://codewithsky.com/website-templates/
+Author: CodeWithSky
+Author URI: https://codewithsky.com
+Description: A clean, fast and free WordPress block theme for blogs and online magazines. Featured post layout, reading-friendly typography, dark style variation and ready-made patterns. No plugins needed.
+Requires at least: 6.6
+Tested up to: 7.2
+Requires PHP: 7.4
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: papermoss
+Tags: blog, news, one-column, two-columns, three-columns, block-patterns, block-styles, custom-colors, custom-logo, custom-menu, editor-style, featured-images, full-site-editing, style-variations, translation-ready, wide-blocks, accessibility-ready
+*/
+
+/* Only rules that theme.json cannot express. Colours, sizes and spacing come from theme.json. */
+
+/* ---------- Base ---------- */
+
+body {
+	-webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4,
+.wp-block-post-title {
+	text-wrap: balance;
+	overflow-wrap: break-word;
+}
+
+p, li, dd, td, figcaption {
+	overflow-wrap: break-word;
+}
+
+a {
+	text-decoration-thickness: 1px;
+	text-underline-offset: 0.18em;
+}
+
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+	outline: 2px solid currentColor;
+	outline-offset: 3px;
+}
+
+/* ---------- Post meta: date · author · category ---------- */
+
+.papermoss-meta {
+	font-size: var(--wp--preset--font-size--small);
+	line-height: 1.5;
+}
+
+.papermoss-meta > :not(:last-child)::after {
+	content: "·" / "";
+	color: var(--wp--preset--color--muted);
+	margin-inline: 0.5em;
+}
+
+/* ---------- Cards: text sits on a strip of "paper" cut into the image ---------- */
+
+.papermoss-card > .papermoss-notch {
+	position: relative;
+	width: fit-content;
+	max-width: calc(100% - 1.5rem);
+	margin-block-start: -1.4rem;
+	padding-block-start: 0.5rem;
+	padding-inline-end: 1rem;
+	background-color: var(--wp--preset--color--base);
+}
+
+.papermoss-card > .papermoss-notch + * {
+	margin-block-start: 0.6rem;
+}
+
+.papermoss-card .wp-block-post-featured-image {
+	overflow: hidden;
+}
+
+.papermoss-card .wp-block-post-excerpt__excerpt {
+	margin: 0;
+}
+
+@media (min-width: 782px) {
+	.papermoss-card > .papermoss-notch-large {
+		max-width: 47rem;
+		margin-block-start: -6.5rem;
+		padding-block-start: 1.5rem;
+		padding-inline-end: 2.5rem;
+	}
+}
+
+@media (max-width: 781px) {
+	.papermoss-card-featured .wp-block-post-featured-image,
+	.papermoss-card-featured .wp-block-post-featured-image img {
+		aspect-ratio: 3 / 2 !important;
+	}
+}
+
+/* Posts without a featured image */
+
+.papermoss-fallback {
+	box-sizing: border-box;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 1.5rem;
+	background-color: var(--wp--preset--color--highlight);
+	color: var(--wp--preset--color--contrast);
+	font-family: var(--wp--preset--font-family--heading);
+	letter-spacing: -0.03em;
+	line-height: 1;
+	text-align: center;
+	container-type: inline-size;
+}
+
+.papermoss-fallback span {
+	min-width: 0;
+	font-size: clamp(1.5rem, 13cqi, 5rem);
+	overflow-wrap: anywhere;
+}
+
+.papermoss-fallback.is-tone-1 {
+	background-color: var(--wp--preset--color--accent);
+	color: var(--wp--preset--color--on-accent);
+}
+
+.papermoss-fallback.is-tone-2 {
+	background-color: var(--wp--preset--color--surface);
+}
+
+/* ---------- Header and home intro ---------- */
+
+.papermoss-header .wp-block-site-title {
+	overflow-wrap: anywhere;
+}
+
+.papermoss-header-tools {
+	flex-shrink: 0;
+}
+
+.papermoss-header .wp-block-search__button {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 2.75rem;
+	height: 2.75rem;
+	margin-inline: 0 -0.625rem;
+	padding: 0;
+	background: transparent;
+	color: var(--wp--preset--color--contrast);
+}
+
+.papermoss-header .wp-block-search__inside-wrapper {
+	position: relative;
+	align-items: center;
+}
+
+/* The open search field floats over the header, so nothing else has to move. */
+.papermoss-header .wp-block-search:not(.wp-block-search__searchfield-hidden) .wp-block-search__input {
+	position: absolute;
+	inset-inline-end: 100%;
+	z-index: 2;
+	width: min(22rem, 100vw - 4.625rem);
+	max-width: none;
+	box-sizing: border-box;
+}
+
+.papermoss-header .wp-block-navigation__responsive-container-open,
+.papermoss-header .wp-block-navigation__responsive-container-close {
+	padding: 0.625rem;
+}
+
+.papermoss-header .wp-block-navigation__responsive-container.is-menu-open {
+	padding: 1.25rem clamp(1.25rem, 4vw, 3rem);
+	font-size: var(--wp--preset--font-size--large);
+}
+
+main > .screen-reader-text + * {
+	margin-block-start: 0;
+}
+
+.papermoss-tagline {
+	line-height: 1.3;
+	letter-spacing: -0.01em;
+}
+
+.papermoss-tagline + .papermoss-featured {
+	margin-block-start: var(--wp--preset--spacing--40);
+}
+
+/* ---------- Forms ---------- */
+
+.wp-block-search__input,
+.wp-block-post-comments-form :where(input:not([type="submit"], [type="checkbox"]), textarea),
+.post-password-form input[type="password"] {
+	padding: 0.65em 0.85em;
+	border: 1px solid var(--wp--preset--color--muted);
+	border-radius: 0;
+	background-color: var(--wp--preset--color--base);
+	color: var(--wp--preset--color--contrast);
+	font: inherit;
+	font-size: 1rem;
+}
+
+.wp-block-post-comments-form input[type="submit"],
+.post-password-form input[type="submit"] {
+	cursor: pointer;
+}
+
+.wp-block-post-comments-form label {
+	font-size: var(--wp--preset--font-size--small);
+	font-weight: 600;
+}
+
+.wp-block-post-comments-form .comment-form-cookies-consent label {
+	font-weight: 400;
+}
+
+.wp-block-query-pagination-numbers {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.25rem 0.9rem;
+}
+
+/* ---------- Topic links ---------- */
+
+.papermoss-topics a,
+.papermoss-category-tiles a {
+	margin: 0;
+}
+
+.papermoss-topics {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem 1.25rem;
+}
+
+.papermoss-topics.is-vertical {
+	flex-direction: column;
+	gap: 0.375rem;
+}
+
+.papermoss-topics.is-vertical a {
+	color: var(--wp--preset--color--contrast);
+	text-decoration: none;
+}
+
+.papermoss-topics.is-vertical a:hover {
+	text-decoration: underline;
+}
+
+.papermoss-category-tiles {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+	gap: var(--wp--preset--spacing--30);
+}
+
+.papermoss-category-tiles a {
+	display: flex;
+	align-items: flex-end;
+	justify-content: space-between;
+	min-height: 8.5rem;
+	padding: 1.25rem;
+	background-color: var(--wp--preset--color--surface);
+	color: var(--wp--preset--color--contrast);
+	font-family: var(--wp--preset--font-family--heading);
+	line-height: 1.2;
+	text-decoration: none;
+}
+
+.papermoss-category-tiles a:hover {
+	background-color: var(--wp--preset--color--highlight);
+}
+
+.papermoss-category-tiles .tag-link-count {
+	color: var(--wp--preset--color--muted);
+	font-family: var(--wp--preset--font-family--body);
+	font-size: 1rem;
+}
+
+.papermoss-category-tiles a:hover .tag-link-count {
+	color: inherit;
+}
+
+/* ---------- Articles ---------- */
+
+.papermoss-tags {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+}
+
+.papermoss-tags a {
+	padding: 0.25em 0.8em;
+	background-color: var(--wp--preset--color--surface);
+	color: var(--wp--preset--color--contrast);
+}
+
+.papermoss-tags .wp-block-post-terms__separator {
+	display: none;
+}
+
+.papermoss-post-nav > * {
+	overflow-wrap: anywhere;
+	flex: 0 1 48%;
+	min-width: 0;
+	line-height: 1.4;
+}
+
+.papermoss-post-nav .post-navigation-link-next {
+	margin-inline-start: auto;
+}
+
+.papermoss-post-nav .post-navigation-link__label {
+	display: block;
+	color: var(--wp--preset--color--muted);
+	font-size: var(--wp--preset--font-size--small);
+}
+
+.papermoss-author-box .wp-block-avatar,
+.papermoss-comment > .wp-block-avatar {
+	flex-shrink: 0;
+}
+
+.papermoss-comment-body {
+	flex: 1;
+	min-width: 0;
+}
+
+.papermoss-comments .wp-block-comment-template li > ol {
+	padding-inline-start: clamp(0.75rem, 3vw, 2.5rem);
+	list-style: none;
+}
+
+.papermoss-comments .wp-block-comment-content :is(ol, li > ol) {
+	padding-inline-start: 1.5em;
+	list-style: decimal;
+}
+
+.papermoss-comments .wp-block-comment-template > li + li,
+.papermoss-comments .wp-block-comment-template li > ol:not(.wp-block-comment-content ol),
+.papermoss-comments .wp-block-comment-template li > ol > li.comment + li {
+	margin-block-start: var(--wp--preset--spacing--40);
+}
+
+.papermoss-newsletter-text {
+	flex: 1 1 24rem;
+	max-width: 38rem;
+}
+
+.wp-block-post-content > :where(h2, h3, h4, h5, h6):not(:first-child) {
+	margin-block-start: 1.6em;
+}
+
+.wp-block-post-content :where(li + li) {
+	margin-block-start: 0.35em;
+}
+
+.wp-block-table :where(th, td) {
+	padding: 0.6em 0.75em;
+	border: 0;
+	border-block-end: 1px solid var(--wp--preset--color--border);
+}
+
+.wp-block-table :where(thead) {
+	border-block-end: 2px solid var(--wp--preset--color--contrast);
+	text-align: start;
+}
+
+.wp-block-table.is-style-stripes tbody tr:nth-child(odd) {
+	background-color: var(--wp--preset--color--surface);
+}
+
+:where(:not(pre)) > code,
+kbd {
+	padding: 0.12em 0.35em;
+	background-color: var(--wp--preset--color--surface);
+	font-family: var(--wp--preset--font-family--mono);
+	font-size: 0.9em;
+}
+
+pre {
+	max-width: 100%;
+	overflow-x: auto;
+}
+
+/* Content from the classic editor and embeds with a fixed width */
+
+:where(.wp-block-post-content, .wp-block-comment-content) :where(img, iframe, video, object, embed, .wp-caption) {
+	max-width: 100%;
+}
+
+.wp-block-post-content > :is(.wp-caption, iframe, video, object, embed) {
+	max-width: min(100%, var(--wp--style--global--content-size));
+}
+
+:where(.wp-block-post-content, .wp-block-comment-content) :where(img) {
+	height: auto;
+}
+
+:where(.wp-block-post-content, .wp-block-comment-content) table:not(.wp-block-table > table, .wp-calendar-table) {
+	display: block;
+	max-width: min(100%, var(--wp--style--global--content-size));
+	overflow-x: auto;
+}
+
+.wp-block-embed__wrapper {
+	overflow-x: auto;
+}
+
+/* Keep floated blocks next to the text column on wide screens */
+.wp-block-post-content.is-layout-constrained > .alignleft {
+	margin-inline-start: max(0px, (100% - var(--wp--style--global--content-size)) / 2);
+}
+
+.wp-block-post-content.is-layout-constrained > .alignright {
+	margin-inline-end: max(0px, (100% - var(--wp--style--global--content-size)) / 2);
+}
+
+.wp-block-post-content p > .alignleft,
+.wp-block-post-content p > a > .alignleft {
+	float: left;
+	margin: 0.4em 1.25em 0.5em 0;
+}
+
+.wp-block-post-content p > .alignright,
+.wp-block-post-content p > a > .alignright {
+	float: right;
+	margin: 0.4em 0 0.5em 1.25em;
+}
+
+.wp-block-post-content p > .aligncenter,
+.wp-block-post-content p > a > .aligncenter {
+	display: block;
+	margin-inline: auto;
+}
+
+.wp-caption-text {
+	margin-block: 0.5rem 0;
+	color: var(--wp--preset--color--muted);
+	font-size: var(--wp--preset--font-size--small);
+}
+
+/* ---------- Block styles ---------- */
+
+ul.is-style-papermoss-checklist {
+	padding-inline-start: 0;
+	list-style: none;
+}
+
+ul.is-style-papermoss-checklist > li {
+	padding-inline-start: 1.8em;
+	text-indent: -1.8em;
+}
+
+ul.is-style-papermoss-checklist > li::before {
+	content: "✓" / "";
+	display: inline-block;
+	width: 1.8em;
+	color: var(--wp--preset--color--accent);
+	font-weight: 700;
+	text-indent: 0;
+}
+
+.wp-block-quote.is-style-papermoss-pull-quote {
+	padding-inline-start: 0;
+	border: 0;
+	font-size: var(--wp--preset--font-size--x-large);
+	line-height: 1.3;
+}

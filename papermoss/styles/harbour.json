@@ -1,0 +1,51 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.6/theme.json",
+	"version": 3,
+	"title": "Harbour",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"slug": "base",
+					"name": "Paper",
+					"color": "#F5F8FB"
+				},
+				{
+					"slug": "surface",
+					"name": "Surface",
+					"color": "#E3EBF3"
+				},
+				{
+					"slug": "contrast",
+					"name": "Ink",
+					"color": "#142233"
+				},
+				{
+					"slug": "muted",
+					"name": "Muted ink",
+					"color": "#4B5B6C"
+				},
+				{
+					"slug": "accent",
+					"name": "Accent",
+					"color": "#A8331C"
+				},
+				{
+					"slug": "on-accent",
+					"name": "Text on accent",
+					"color": "#FFFFFF"
+				},
+				{
+					"slug": "highlight",
+					"name": "Highlight",
+					"color": "#FFD37D"
+				},
+				{
+					"slug": "border",
+					"name": "Line",
+					"color": "#C9D6E2"
+				}
+			]
+		}
+	}
+}

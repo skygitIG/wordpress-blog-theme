@@ -1,0 +1,53 @@
+<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+
+<!-- wp:group {"tagName":"main","style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|60"},"blockGap":"var:preset|spacing|50"}},"layout":{"type":"constrained"}} -->
+<main class="wp-block-group" style="padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:site-title {"level":1,"isLink":false,"className":"screen-reader-text"} /-->
+
+<!-- wp:site-tagline {"align":"wide","className":"papermoss-tagline","fontSize":"x-large","fontFamily":"heading"} /-->
+
+<!-- wp:query {"queryId":1,"query":{"perPage":1,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":false,"papermossFeatured":true},"align":"wide","className":"papermoss-featured hide-when-empty","layout":{"type":"default"}} -->
+<div class="wp-block-query alignwide papermoss-featured hide-when-empty"><!-- wp:post-template {"layout":{"type":"default"}} -->
+<!-- wp:group {"className":"papermoss-card papermoss-card-featured","style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"layout":{"type":"default"}} -->
+<div class="wp-block-group papermoss-card papermoss-card-featured"><!-- wp:post-featured-image {"isLink":true,"aspectRatio":"2/1","sizeSlug":"full","className":"has-fallback"} /-->
+
+<!-- wp:group {"className":"papermoss-notch papermoss-notch-large","style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"layout":{"type":"default"}} -->
+<div class="wp-block-group papermoss-notch papermoss-notch-large"><!-- wp:template-part {"slug":"post-meta"} /-->
+
+<!-- wp:post-title {"level":2,"isLink":true,"fontSize":"huge"} /-->
+
+<!-- wp:post-excerpt {"excerptLength":32} /--></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+<!-- /wp:post-template --></div>
+<!-- /wp:query -->
+
+<!-- wp:pattern {"slug":"papermoss/hidden-latest-heading"} /-->
+
+<!-- wp:query {"queryId":2,"query":{"perPage":10,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":true},"align":"wide","layout":{"type":"default"}} -->
+<div class="wp-block-query alignwide"><!-- wp:post-template {"style":{"spacing":{"blockGap":"var:preset|spacing|50"}},"layout":{"type":"grid","minimumColumnWidth":"18rem"}} -->
+<!-- wp:group {"className":"papermoss-card","style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"layout":{"type":"default"}} -->
+<div class="wp-block-group papermoss-card"><!-- wp:post-featured-image {"isLink":true,"aspectRatio":"3/2","sizeSlug":"medium_large","className":"has-fallback"} /-->
+
+<!-- wp:template-part {"slug":"post-meta","className":"papermoss-notch"} /-->
+
+<!-- wp:post-title {"level":3,"isLink":true,"fontSize":"x-large"} /-->
+
+<!-- wp:post-excerpt {"excerptLength":22,"fontSize":"small"} /--></div>
+<!-- /wp:group -->
+<!-- /wp:post-template -->
+
+<!-- wp:query-pagination {"paginationArrow":"arrow","style":{"spacing":{"margin":{"top":"var:preset|spacing|50"}}},"layout":{"type":"flex","justifyContent":"space-between"}} -->
+<!-- wp:query-pagination-previous /-->
+
+<!-- wp:query-pagination-numbers /-->
+
+<!-- wp:query-pagination-next /-->
+<!-- /wp:query-pagination -->
+
+<!-- wp:query-no-results -->
+<!-- wp:pattern {"slug":"papermoss/hidden-no-posts"} /-->
+<!-- /wp:query-no-results --></div>
+<!-- /wp:query --></main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->
