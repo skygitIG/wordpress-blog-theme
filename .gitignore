@@ -1,0 +1,17 @@
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.idea/
+.vscode/
+
+# Local builds and logs
+*.zip
+*.log
+node_modules/
+
+# Never commit secrets
+.env
+.env.*
