@@ -45,7 +45,7 @@
 		},
 		{
 			"step": "runPHP",
-			"code": "<?php require_once '/wordpress/wp-load.php'; foreach ( get_posts( array( 'post_type' => array( 'post', 'page' ), 'post_status' => 'any', 'numberposts' => -1 ) ) as $p ) { wp_delete_post( $p->ID, true ); }"
+			"code": "<?php require_once '/wordpress/wp-load.php'; foreach ( get_posts( array( 'post_type' => array( 'post', 'page' ), 'post_status' => 'any', 'numberposts' => -1 ) ) as $p ) { wp_delete_post( $p->ID, true ); }\n// Faster demo start: only make the image sizes the demo needs.\nwp_mkdir_p( WPMU_PLUGIN_DIR );\nfile_put_contents( WPMU_PLUGIN_DIR . '/demo-image-sizes.php', \"<?php add_filter( 'intermediate_image_sizes_advanced', function ( \\$sizes ) { return array_intersect_key( \\$sizes, array( 'medium_large' => 1 ) ); } );\" );\n"
 		},
 		{
 			"step": "importWxr",

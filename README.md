@@ -9,7 +9,7 @@ A clean, fast blog theme you can change completely in the WordPress Site Editor.
 
 **[Live demo](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/skygitIG/wordpress-blog-theme/main/blueprint.json)** · **[Download ZIP](https://github.com/skygitIG/wordpress-blog-theme/releases/latest/download/papermoss.zip)**
 
-> The live demo runs a full WordPress in your browser with [WordPress Playground](https://wordpress.org/playground/), so the first load takes a minute or two. You are logged in, so you can open the Site Editor and try things. Nothing you change is saved.
+> The live demo runs a full WordPress in your browser with [WordPress Playground](https://wordpress.org/playground/), so the first load can take two or three minutes. You are logged in, so you can open the Site Editor and try things. Nothing you change is saved.
 
 ---
 
