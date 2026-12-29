@@ -1,0 +1,1732 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Demo content for the Papermoss theme. Import it in Tools > Import > WordPress and tick "Download and import file attachments". -->
+<!-- All posts, people and places are fictional. Photo credits: CREDITS.md in the repository. -->
+<rss version="2.0" xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:wfw="http://wellformedweb.org/CommentAPI/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wp="http://wordpress.org/export/1.2/">
+<channel>
+<title>Papermoss</title>
+<link>https://example.com</link>
+<description>Notes on slower days, good food and simple tools</description>
+<pubDate>Sun, 27 Dec 2026 09:00:00 +0000</pubDate>
+<language>en-US</language>
+<wp:wxr_version>1.2</wp:wxr_version>
+<wp:base_site_url>https://example.com</wp:base_site_url>
+<wp:base_blog_url>https://example.com</wp:base_blog_url>
+<wp:author><wp:author_id>1</wp:author_id><wp:author_login><![CDATA[mara]]></wp:author_login><wp:author_email><![CDATA[mara@example.com]]></wp:author_email><wp:author_display_name><![CDATA[Mara Ellison]]></wp:author_display_name><wp:author_first_name><![CDATA[Mara]]></wp:author_first_name><wp:author_last_name><![CDATA[Ellison]]></wp:author_last_name></wp:author>
+<wp:category><wp:term_id>11</wp:term_id><wp:category_nicename><![CDATA[productivity]]></wp:category_nicename><wp:category_parent></wp:category_parent><wp:cat_name><![CDATA[Productivity]]></wp:cat_name><wp:category_description><![CDATA[Small, realistic ways to make room for the work and the rest.]]></wp:category_description></wp:category>
+<wp:category><wp:term_id>12</wp:term_id><wp:category_nicename><![CDATA[travel]]></wp:category_nicename><wp:category_parent></wp:category_parent><wp:cat_name><![CDATA[Travel]]></wp:cat_name><wp:category_description><![CDATA[Slow trips, light bags and places worth a detour.]]></wp:category_description></wp:category>
+<wp:category><wp:term_id>13</wp:term_id><wp:category_nicename><![CDATA[tech]]></wp:category_nicename><wp:category_parent></wp:category_parent><wp:cat_name><![CDATA[Tech]]></wp:cat_name><wp:category_description><![CDATA[Simple tools and habits that keep working.]]></wp:category_description></wp:category>
+<wp:category><wp:term_id>14</wp:term_id><wp:category_nicename><![CDATA[food]]></wp:category_nicename><wp:category_parent></wp:category_parent><wp:cat_name><![CDATA[Food]]></wp:cat_name><wp:category_description><![CDATA[Everyday cooking with very few rules.]]></wp:category_description></wp:category>
+<wp:tag><wp:term_id>30</wp:term_id><wp:tag_slug><![CDATA[trains]]></wp:tag_slug><wp:tag_name><![CDATA[trains]]></wp:tag_name></wp:tag>
+<wp:tag><wp:term_id>31</wp:term_id><wp:tag_slug><![CDATA[slow-travel]]></wp:tag_slug><wp:tag_name><![CDATA[slow travel]]></wp:tag_name></wp:tag>
+<wp:tag><wp:term_id>32</wp:term_id><wp:tag_slug><![CDATA[cooking]]></wp:tag_slug><wp:tag_name><![CDATA[cooking]]></wp:tag_name></wp:tag>
+<wp:tag><wp:term_id>33</wp:term_id><wp:tag_slug><![CDATA[weeknight-dinners]]></wp:tag_slug><wp:tag_name><![CDATA[weeknight dinners]]></wp:tag_name></wp:tag>
+<wp:tag><wp:term_id>34</wp:term_id><wp:tag_slug><![CDATA[planning]]></wp:tag_slug><wp:tag_name><![CDATA[planning]]></wp:tag_name></wp:tag>
+<wp:tag><wp:term_id>35</wp:term_id><wp:tag_slug><![CDATA[lists]]></wp:tag_slug><wp:tag_name><![CDATA[lists]]></wp:tag_name></wp:tag>
+<wp:tag><wp:term_id>36</wp:term_id><wp:tag_slug><![CDATA[writing]]></wp:tag_slug><wp:tag_name><![CDATA[writing]]></wp:tag_name></wp:tag>
+<wp:tag><wp:term_id>37</wp:term_id><wp:tag_slug><![CDATA[simple-tools]]></wp:tag_slug><wp:tag_name><![CDATA[simple tools]]></wp:tag_name></wp:tag>
+<wp:tag><wp:term_id>38</wp:term_id><wp:tag_slug><![CDATA[packing]]></wp:tag_slug><wp:tag_name><![CDATA[packing]]></wp:tag_name></wp:tag>
+<wp:tag><wp:term_id>39</wp:term_id><wp:tag_slug><![CDATA[short-trips]]></wp:tag_slug><wp:tag_name><![CDATA[short trips]]></wp:tag_name></wp:tag>
+<wp:tag><wp:term_id>40</wp:term_id><wp:tag_slug><![CDATA[coffee]]></wp:tag_slug><wp:tag_name><![CDATA[coffee]]></wp:tag_name></wp:tag>
+<wp:tag><wp:term_id>41</wp:term_id><wp:tag_slug><![CDATA[kitchen-basics]]></wp:tag_slug><wp:tag_name><![CDATA[kitchen basics]]></wp:tag_name></wp:tag>
+<wp:tag><wp:term_id>42</wp:term_id><wp:tag_slug><![CDATA[reading]]></wp:tag_slug><wp:tag_name><![CDATA[reading]]></wp:tag_name></wp:tag>
+<wp:tag><wp:term_id>43</wp:term_id><wp:tag_slug><![CDATA[habits]]></wp:tag_slug><wp:tag_name><![CDATA[habits]]></wp:tag_name></wp:tag>
+<wp:tag><wp:term_id>44</wp:term_id><wp:tag_slug><![CDATA[backups]]></wp:tag_slug><wp:tag_name><![CDATA[backups]]></wp:tag_name></wp:tag>
+<wp:tag><wp:term_id>45</wp:term_id><wp:tag_slug><![CDATA[walking]]></wp:tag_slug><wp:tag_name><![CDATA[walking]]></wp:tag_name></wp:tag>
+<wp:tag><wp:term_id>46</wp:term_id><wp:tag_slug><![CDATA[cities]]></wp:tag_slug><wp:tag_name><![CDATA[cities]]></wp:tag_name></wp:tag>
+<wp:tag><wp:term_id>47</wp:term_id><wp:tag_slug><![CDATA[breakfast]]></wp:tag_slug><wp:tag_name><![CDATA[breakfast]]></wp:tag_name></wp:tag>
+<wp:tag><wp:term_id>48</wp:term_id><wp:tag_slug><![CDATA[quick-meals]]></wp:tag_slug><wp:tag_name><![CDATA[quick meals]]></wp:tag_name></wp:tag>
+<wp:term><wp:term_id>60</wp:term_id><wp:term_taxonomy><![CDATA[nav_menu]]></wp:term_taxonomy><wp:term_slug><![CDATA[primary]]></wp:term_slug><wp:term_parent></wp:term_parent><wp:term_name><![CDATA[Primary]]></wp:term_name></wp:term>
+<item>
+<title><![CDATA[Sunlight at the end of an empty station platform]]></title>
+<link>https://example.com/photo-station-sunrise/</link>
+<pubDate>Sat, 12 Dec 2026 08:30:00 +0000</pubDate>
+<dc:creator><![CDATA[mara]]></dc:creator>
+<guid isPermaLink="false">https://example.com/?p=101</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[An early start is worth it for the first hour of light.]]></excerpt:encoded>
+<wp:post_id>101</wp:post_id>
+<wp:post_date><![CDATA[2026-12-12 08:30:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-12 08:30:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[photo-station-sunrise]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/skygitIG/wordpress-blog-theme/main/demo/images/station-sunrise.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[Sunlight at the end of an empty station platform]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title><![CDATA[Railway tracks running across a bridge towards green hills]]></title>
+<link>https://example.com/photo-railway-hills/</link>
+<pubDate>Sat, 12 Dec 2026 08:30:00 +0000</pubDate>
+<dc:creator><![CDATA[mara]]></dc:creator>
+<guid isPermaLink="false">https://example.com/?p=102</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>102</wp:post_id>
+<wp:post_date><![CDATA[2026-12-12 08:30:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-12 08:30:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[photo-railway-hills]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/skygitIG/wordpress-blog-theme/main/demo/images/railway-hills.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[Railway tracks running across a bridge towards green hills]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title><![CDATA[The slow train is usually the better trip]]></title>
+<link>https://example.com/the-slow-train-is-usually-the-better-trip/</link>
+<pubDate>Sat, 12 Dec 2026 08:30:00 +0000</pubDate>
+<dc:creator><![CDATA[mara]]></dc:creator>
+<guid isPermaLink="false">https://example.com/?p=103</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>I used to book the fastest connection I could find. It felt sensible. Then a cancelled express put me on a stopping service through the hills, and the journey I had been trying to shorten turned into the part of the trip I still talk about.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>A slow train stops at places you have never heard of. People get on with shopping bags, bicycles and once, in my carriage, a very calm goat. Nobody is in a hurry, so the mood in the carriage changes. You put the phone away because the view keeps moving, and after an hour you notice that you have been thinking in full sentences again.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">What you trade, and what you get</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The trade is simple. You give up a few hours and some certainty. In return you see how a region fits together: where the farms end, where the river turns, which towns have a market on a Tuesday. Flying over a place, or crossing it on a fast line in a cutting, tells you almost nothing about it.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>It is often cheaper too. Regional tickets rarely sell out, and many of them let you get off, eat lunch and carry on later the same day.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":101,"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="https://raw.githubusercontent.com/skygitIG/wordpress-blog-theme/main/demo/images/station-sunrise.webp" alt="Sunlight at the end of an empty station platform" class="wp-image-101"/><figcaption class="wp-element-caption">An early start is worth it for the first hour of light.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">How to plan a slow day</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>You do not need a big plan, but a little preparation keeps the day pleasant.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Check the last train of the day before you check the first one.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Sit on the side facing the valley or the coast. A quick look at a map will tell you which.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Bring real food and more water than you think you need.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Pick one stop to explore and leave the others for next time.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Download your ticket. Small stations do not always have a signal.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>That is all of it. Everything else you can decide on board.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>The best part of the journey was a forty minute wait at a station with one bench and a lemon tree.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">When it is not worth it</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>If you have a wedding to attend or a tight connection, take the express. Slow travel should be a choice, not a test of patience. Overnight stopping services are also harder than they sound, unless you can sleep sitting up.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>But if you have a free Saturday and no particular place to be, look at the timetable for the train that nobody recommends. Buy a return ticket, take a book you will not read, and get off somewhere with a good name. You will be home for dinner, and it will feel as if you were away for a week.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+<excerpt:encoded><![CDATA[The fast service saves two hours. The slow one gives you a window, a table and a reason to look up.]]></excerpt:encoded>
+<wp:post_id>103</wp:post_id>
+<wp:post_date><![CDATA[2026-12-12 08:30:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-12 08:30:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[the-slow-train-is-usually-the-better-trip]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[post]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>1</wp:is_sticky>
+<category domain="category" nicename="travel"><![CDATA[Travel]]></category>
+<category domain="post_tag" nicename="trains"><![CDATA[trains]]></category>
+<category domain="post_tag" nicename="slow-travel"><![CDATA[slow travel]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[102]]></wp:meta_value></wp:postmeta>
+<wp:comment><wp:comment_id>1</wp:comment_id><wp:comment_author><![CDATA[Theo Lindqvist]]></wp:comment_author><wp:comment_author_email><![CDATA[theo-lindqvist@example.com]]></wp:comment_author_email><wp:comment_author_url></wp:comment_author_url><wp:comment_author_IP></wp:comment_author_IP><wp:comment_date><![CDATA[2026-12-13 09:12:00]]></wp:comment_date><wp:comment_date_gmt><![CDATA[2026-12-13 09:12:00]]></wp:comment_date_gmt><wp:comment_content><![CDATA[The tip about checking the last train first would have saved me a long night in a waiting room. Lovely piece.]]></wp:comment_content><wp:comment_approved><![CDATA[1]]></wp:comment_approved><wp:comment_type><![CDATA[comment]]></wp:comment_type><wp:comment_parent>0</wp:comment_parent><wp:comment_user_id>0</wp:comment_user_id></wp:comment>
+<wp:comment><wp:comment_id>2</wp:comment_id><wp:comment_author><![CDATA[Mara Ellison]]></wp:comment_author><wp:comment_author_email><![CDATA[mara-ellison@example.com]]></wp:comment_author_email><wp:comment_author_url></wp:comment_author_url><wp:comment_author_IP></wp:comment_author_IP><wp:comment_date><![CDATA[2026-12-13 10:40:00]]></wp:comment_date><wp:comment_date_gmt><![CDATA[2026-12-13 10:40:00]]></wp:comment_date_gmt><wp:comment_content><![CDATA[Thank you, Theo. I learned that one the hard way too.]]></wp:comment_content><wp:comment_approved><![CDATA[1]]></wp:comment_approved><wp:comment_type><![CDATA[comment]]></wp:comment_type><wp:comment_parent>1</wp:comment_parent><wp:comment_user_id>0</wp:comment_user_id></wp:comment>
+<wp:comment><wp:comment_id>3</wp:comment_id><wp:comment_author><![CDATA[Ines Okafor]]></wp:comment_author><wp:comment_author_email><![CDATA[ines-okafor@example.com]]></wp:comment_author_email><wp:comment_author_url></wp:comment_author_url><wp:comment_author_IP></wp:comment_author_IP><wp:comment_date><![CDATA[2026-12-14 18:05:00]]></wp:comment_date><wp:comment_date_gmt><![CDATA[2026-12-14 18:05:00]]></wp:comment_date_gmt><wp:comment_content><![CDATA[I tried this last weekend and got off at a town with a cheese market. No regrets.]]></wp:comment_content><wp:comment_approved><![CDATA[1]]></wp:comment_approved><wp:comment_type><![CDATA[comment]]></wp:comment_type><wp:comment_parent>0</wp:comment_parent><wp:comment_user_id>0</wp:comment_user_id></wp:comment>
+</item>
+<item>
+<title><![CDATA[Chopped cabbage, peppers and herbs in a small pan on a wooden board]]></title>
+<link>https://example.com/photo-vegetable-pan/</link>
+<pubDate>Sat, 26 Dec 2026 17:10:00 +0000</pubDate>
+<dc:creator><![CDATA[mara]]></dc:creator>
+<guid isPermaLink="false">https://example.com/?p=104</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[Red cabbage, peppers and whatever herbs were left.]]></excerpt:encoded>
+<wp:post_id>104</wp:post_id>
+<wp:post_date><![CDATA[2026-12-26 17:10:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-26 17:10:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[photo-vegetable-pan]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/skygitIG/wordpress-blog-theme/main/demo/images/vegetable-pan.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[Chopped cabbage, peppers and herbs in a small pan on a wooden board]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title><![CDATA[Red onion, parsnips, herbs and peppercorns on a chopping board]]></title>
+<link>https://example.com/photo-vegetables-board/</link>
+<pubDate>Sat, 26 Dec 2026 17:10:00 +0000</pubDate>
+<dc:creator><![CDATA[mara]]></dc:creator>
+<guid isPermaLink="false">https://example.com/?p=105</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>105</wp:post_id>
+<wp:post_date><![CDATA[2026-12-26 17:10:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-26 17:10:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[photo-vegetables-board]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/skygitIG/wordpress-blog-theme/main/demo/images/vegetables-board.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[Red onion, parsnips, herbs and peppercorns on a chopping board]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title><![CDATA[A pot of vegetables and no recipe]]></title>
+<link>https://example.com/a-pot-of-vegetables-and-no-recipe/</link>
+<pubDate>Sat, 26 Dec 2026 17:10:00 +0000</pubDate>
+<dc:creator><![CDATA[mara]]></dc:creator>
+<guid isPermaLink="false">https://example.com/?p=106</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Most weeknight cooking goes wrong before the stove is on. You find a recipe, you are missing two ingredients, and twenty minutes later you are eating toast. The way out is to learn one method well enough that the ingredients stop mattering.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Mine is a single pot of vegetables. It takes about forty minutes, most of them unattended, and it has never been exactly the same twice.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Start slow, finish fast</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The whole method is about timing. Onions, carrots and anything else that needs to soften go in first with oil and salt. Give them ten full minutes on a low heat. This is the step people rush, and it is where nearly all the flavour comes from.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Spices and garlic go in next, for one minute, until the kitchen smells good. Then add the main vegetables with a splash of water or stock, put the lid on, and leave it alone. Greens, herbs and lemon wait until the last two minutes.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":104,"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="https://raw.githubusercontent.com/skygitIG/wordpress-blog-theme/main/demo/images/vegetable-pan.webp" alt="Chopped cabbage, peppers and herbs in a small pan on a wooden board" class="wp-image-104"/><figcaption class="wp-element-caption">Red cabbage, peppers and whatever herbs were left.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">A rough guide to the pot</h2>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li><strong>Slow base:</strong> onion, leek, carrot, celery, fennel.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Flavour:</strong> garlic, ginger, cumin, chilli, tomato paste.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Main part:</strong> potato, squash, cauliflower, beans, chickpeas.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Last minute:</strong> spinach, peas, parsley, lemon, yoghurt.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>Choose one or two from each line and you have dinner. Choose five from each and you have a mess, so hold back.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>Salt early, acid late. If a pot of vegetables tastes flat, it almost always wants lemon and not more salt.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Make it a meal</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Serve it over rice, with bread, or thinned with stock as a soup. A fried egg on top solves most problems. If you cook a double amount, the second half will taste better tomorrow, when the spices have settled in.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Write down the versions you like, but keep the notes short. “Squash, cumin, lime, very good” is enough. After a few months you will have a small list of your own dinners, and you will notice that you have stopped looking for recipes on a Tuesday night.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+<excerpt:encoded><![CDATA[Learn the order things go into the pot, and you can cook dinner from whatever is in the fridge.]]></excerpt:encoded>
+<wp:post_id>106</wp:post_id>
+<wp:post_date><![CDATA[2026-12-26 17:10:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-26 17:10:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[a-pot-of-vegetables-and-no-recipe]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[post]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="category" nicename="food"><![CDATA[Food]]></category>
+<category domain="post_tag" nicename="cooking"><![CDATA[cooking]]></category>
+<category domain="post_tag" nicename="weeknight-dinners"><![CDATA[weeknight dinners]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[105]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title><![CDATA[Two cups of coffee and a phone on a long wooden cafe table]]></title>
+<link>https://example.com/photo-cafe-table/</link>
+<pubDate>Tue, 22 Dec 2026 07:45:00 +0000</pubDate>
+<dc:creator><![CDATA[mara]]></dc:creator>
+<guid isPermaLink="false">https://example.com/?p=107</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[The list takes about as long as the coffee.]]></excerpt:encoded>
+<wp:post_id>107</wp:post_id>
+<wp:post_date><![CDATA[2026-12-22 07:45:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-22 07:45:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[photo-cafe-table]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/skygitIG/wordpress-blog-theme/main/demo/images/cafe-table.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[Two cups of coffee and a phone on a long wooden cafe table]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title><![CDATA[A laptop beside an open notebook and pen on a wooden desk]]></title>
+<link>https://example.com/photo-laptop-notebook/</link>
+<pubDate>Tue, 22 Dec 2026 07:45:00 +0000</pubDate>
+<dc:creator><![CDATA[mara]]></dc:creator>
+<guid isPermaLink="false">https://example.com/?p=108</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>108</wp:post_id>
+<wp:post_date><![CDATA[2026-12-22 07:45:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-22 07:45:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[photo-laptop-notebook]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/skygitIG/wordpress-blog-theme/main/demo/images/laptop-notebook.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[A laptop beside an open notebook and pen on a wooden desk]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title><![CDATA[Two short lists beat one long one]]></title>
+<link>https://example.com/two-short-lists-beat-one-long-one/</link>
+<pubDate>Tue, 22 Dec 2026 07:45:00 +0000</pubDate>
+<dc:creator><![CDATA[mara]]></dc:creator>
+<guid isPermaLink="false">https://example.com/?p=109</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>For years I kept one long list of everything I had to do. It was complete, honest and completely useless. Forty items look the same size on paper, so each morning I picked the easy ones and felt busy until lunch.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Now I keep two lists. The first has three things on it. The second has everything else. It sounds too simple to matter, and it has lasted longer than any app I have tried.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">The today list</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Three items, written the evening before. Each one has to be something I can finish, so “work on the report” is not allowed. “Write the opening page of the report” is fine. If all three are done by two in the afternoon, good. I can choose another from the second list, or I can go for a walk.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Writing it the evening before matters more than I expected. In the morning I am a poor judge of what is important. At six in the evening, with the day still fresh, I know exactly what should come next.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":107,"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="https://raw.githubusercontent.com/skygitIG/wordpress-blog-theme/main/demo/images/cafe-table.webp" alt="Two cups of coffee and a phone on a long wooden cafe table" class="wp-image-107"/><figcaption class="wp-element-caption">The list takes about as long as the coffee.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">The everything list</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The second list has no order and no dates, apart from real deadlines. Its only job is to hold things so that I do not have to. Once a week I read it from top to bottom and ask three questions.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list {"ordered":true} -->
+<ol class="wp-block-list"><!-- wp:list-item -->
+<li>Does this still need doing?</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Does it need to be done by me?</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>What is the first small step?</li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>About a third of the items disappear each week. They were worries, not tasks.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>A long list tells you what you could do. A short one tells you what you decided.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">When the day falls apart</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Some days nothing on the short list happens. A child is ill, a client calls, the boiler stops. On those days I move the three items to tomorrow and do not add a fourth. The temptation is to catch up by making the next list longer, and that is how you end up with one long list again.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Try it for a week with a pen and one sheet of paper folded in half. Today goes on the front, everything else goes on the back. If it helps, buy a nice notebook afterwards. If it does not, you have only lost a sheet of paper.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+<excerpt:encoded><![CDATA[One list for what matters today, one for everything else, and a rule for moving between them.]]></excerpt:encoded>
+<wp:post_id>109</wp:post_id>
+<wp:post_date><![CDATA[2026-12-22 07:45:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-22 07:45:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[two-short-lists-beat-one-long-one]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[post]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="category" nicename="productivity"><![CDATA[Productivity]]></category>
+<category domain="post_tag" nicename="planning"><![CDATA[planning]]></category>
+<category domain="post_tag" nicename="lists"><![CDATA[lists]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[108]]></wp:meta_value></wp:postmeta>
+<wp:comment><wp:comment_id>4</wp:comment_id><wp:comment_author><![CDATA[Jonas Reid]]></wp:comment_author><wp:comment_author_email><![CDATA[jonas-reid@example.com]]></wp:comment_author_email><wp:comment_author_url></wp:comment_author_url><wp:comment_author_IP></wp:comment_author_IP><wp:comment_date><![CDATA[2026-12-23 08:30:00]]></wp:comment_date><wp:comment_date_gmt><![CDATA[2026-12-23 08:30:00]]></wp:comment_date_gmt><wp:comment_content><![CDATA[Writing the list in the evening is the part that finally made it work for me.]]></wp:comment_content><wp:comment_approved><![CDATA[1]]></wp:comment_approved><wp:comment_type><![CDATA[comment]]></wp:comment_type><wp:comment_parent>0</wp:comment_parent><wp:comment_user_id>0</wp:comment_user_id></wp:comment>
+</item>
+<item>
+<title><![CDATA[A keyboard and a mug on a dark desk in black and white]]></title>
+<link>https://example.com/photo-keyboard-mug/</link>
+<pubDate>Sat, 19 Dec 2026 09:20:00 +0000</pubDate>
+<dc:creator><![CDATA[mara]]></dc:creator>
+<guid isPermaLink="false">https://example.com/?p=110</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[No sync settings, no themes, no toolbar.]]></excerpt:encoded>
+<wp:post_id>110</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 09:20:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 09:20:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[photo-keyboard-mug]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/skygitIG/wordpress-blog-theme/main/demo/images/keyboard-mug.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[A keyboard and a mug on a dark desk in black and white]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title><![CDATA[Close view of the round keys of an old typewriter]]></title>
+<link>https://example.com/photo-typewriter-keys/</link>
+<pubDate>Sat, 19 Dec 2026 09:20:00 +0000</pubDate>
+<dc:creator><![CDATA[mara]]></dc:creator>
+<guid isPermaLink="false">https://example.com/?p=111</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>111</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 09:20:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 09:20:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[photo-typewriter-keys]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/skygitIG/wordpress-blog-theme/main/demo/images/typewriter-keys.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[Close view of the round keys of an old typewriter]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title><![CDATA[Plain text still works]]></title>
+<link>https://example.com/plain-text-still-works/</link>
+<pubDate>Sat, 19 Dec 2026 09:20:00 +0000</pubDate>
+<dc:creator><![CDATA[mara]]></dc:creator>
+<guid isPermaLink="false">https://example.com/?p=112</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>I have notes from three apps that no longer exist. Two of them offered an export, which gave me a folder of files that nothing else could read. The third simply closed. The only notes I still have from that time are the ones I kept in plain text files, by accident, because I was too lazy to move them.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>So now I do it on purpose.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Why it lasts</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>A plain text file is about as basic as a computer can get. It has no hidden formatting, no account and no company behind it. Every operating system can open one, and every editor made in the last forty years can change one. Files are tiny, search is instant, and copying the whole archive to another machine takes a few seconds.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>There is also less to play with. When the only options are words and line breaks, you write the note and move on.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":110,"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="https://raw.githubusercontent.com/skygitIG/wordpress-blog-theme/main/demo/images/keyboard-mug.webp" alt="A keyboard and a mug on a dark desk in black and white" class="wp-image-110"/><figcaption class="wp-element-caption">No sync settings, no themes, no toolbar.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">A setup that takes ten minutes</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>You need one folder and one habit. Here is the structure I use.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>One file per topic, with a name you would search for.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>A date at the start of the name for anything tied to a day.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Simple marks for headings and lists, such as a hash or a dash.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>One file called inbox for thoughts that have no home yet.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>A typical note looks like this:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:code -->
+<pre class="wp-block-code"><code># Garden, spring plan
+- order seeds before the end of January
+- move the mint, it is winning
+- ask about the broken water butt</code></pre>
+<!-- /wp:code -->
+
+<!-- wp:paragraph -->
+<p>Keep the folder in whatever backup or sync service you already trust. The files do not care.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>The best file format is the one you can still read after you have forgotten which program made it.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">What it does not do well</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Plain text is a poor choice for tables, drawings and anything a group needs to edit at the same time. I use a shared document for those and do not feel bad about it. The aim is not to be strict. It is to make sure that the things I want to keep are in a form that will still open later.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>If you have years of notes in an app, do not move them all. Start with today. Put the next note in a file, and the one after that. In a month you will know whether it suits you.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+<excerpt:encoded><![CDATA[Files you can open in any program, on any computer, in twenty years. There is a lot to like.]]></excerpt:encoded>
+<wp:post_id>112</wp:post_id>
+<wp:post_date><![CDATA[2026-12-19 09:20:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-19 09:20:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[plain-text-still-works]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[post]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="category" nicename="tech"><![CDATA[Tech]]></category>
+<category domain="post_tag" nicename="writing"><![CDATA[writing]]></category>
+<category domain="post_tag" nicename="simple-tools"><![CDATA[simple tools]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[111]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title><![CDATA[Hands holding a folded paper map]]></title>
+<link>https://example.com/photo-paper-map/</link>
+<pubDate>Wed, 16 Dec 2026 11:00:00 +0000</pubDate>
+<dc:creator><![CDATA[mara]]></dc:creator>
+<guid isPermaLink="false">https://example.com/?p=113</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[The map stays in the outside pocket.]]></excerpt:encoded>
+<wp:post_id>113</wp:post_id>
+<wp:post_date><![CDATA[2026-12-16 11:00:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-16 11:00:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[photo-paper-map]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/skygitIG/wordpress-blog-theme/main/demo/images/paper-map.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[Hands holding a folded paper map]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title><![CDATA[Wallet, phone, watch, glasses and headphones laid out in rows]]></title>
+<link>https://example.com/photo-packing-flat-lay/</link>
+<pubDate>Wed, 16 Dec 2026 11:00:00 +0000</pubDate>
+<dc:creator><![CDATA[mara]]></dc:creator>
+<guid isPermaLink="false">https://example.com/?p=114</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>114</wp:post_id>
+<wp:post_date><![CDATA[2026-12-16 11:00:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-16 11:00:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[photo-packing-flat-lay]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/skygitIG/wordpress-blog-theme/main/demo/images/packing-flat-lay.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[Wallet, phone, watch, glasses and headphones laid out in rows]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title><![CDATA[What fits in one small bag for a week]]></title>
+<link>https://example.com/what-fits-in-one-small-bag-for-a-week/</link>
+<pubDate>Wed, 16 Dec 2026 11:00:00 +0000</pubDate>
+<dc:creator><![CDATA[mara]]></dc:creator>
+<guid isPermaLink="false">https://example.com/?p=115</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>The first time I travelled with one small bag it was a mistake. The airline had lost my suitcase, and for five days I lived out of a backpack meant for a laptop. By the third day I had stopped missing the suitcase. By the fifth I was wondering what had been in it.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>I have packed small ever since. It is not about being tough or owning clever clothes. It is about not dragging a wheeled box up four flights of stairs.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">The rule of three</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Pack three of anything you wear next to your skin and wash one each evening. Pack one spare of everything else. That covers a week, and with a sink and some soap it covers a month.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Choose colours that work together so that any top goes with any bottom. This does more for a small bag than any folding method, though rolling soft clothes does help a little.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":113,"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="https://raw.githubusercontent.com/skygitIG/wordpress-blog-theme/main/demo/images/paper-map.webp" alt="Hands holding a folded paper map" class="wp-image-113"/><figcaption class="wp-element-caption">The map stays in the outside pocket.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">The full list</h2>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Three shirts, three sets of underwear, three pairs of socks.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>One pair of trousers beyond the pair you are wearing.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>One warm layer and one thin rain jacket.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>A small wash bag with a bar of soap that does everything.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Charger, cable, headphones and a paper book.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>A folding tote for food, laundry and the beach.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>Wear your heaviest shoes on the journey. If you are sure you need a second pair, make them flat and light.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>Nobody has ever noticed that I wore the same jacket in every photograph.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">What I stopped packing</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Jeans, because they never dry. A second jumper, because I only ever wore the first. The “just in case” medicine kit, because most places have a chemist and they are glad to help. I also stopped packing for the person I imagine I will be on holiday, who goes running at dawn and dresses for dinner.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Before you zip the bag, take one thing out. You will know which one it is. Then go for a ten minute walk around the block with it on your back. If it feels fine at the end, it will feel fine at the station.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+<excerpt:encoded><![CDATA[A short packing list, tested on a dozen trips, and the things I finally stopped bringing.]]></excerpt:encoded>
+<wp:post_id>115</wp:post_id>
+<wp:post_date><![CDATA[2026-12-16 11:00:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-16 11:00:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[what-fits-in-one-small-bag-for-a-week]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[post]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="category" nicename="travel"><![CDATA[Travel]]></category>
+<category domain="post_tag" nicename="packing"><![CDATA[packing]]></category>
+<category domain="post_tag" nicename="short-trips"><![CDATA[short trips]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[114]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title><![CDATA[A white mug of milky coffee on a bright red surface]]></title>
+<link>https://example.com/photo-red-mug/</link>
+<pubDate>Wed, 09 Dec 2026 07:15:00 +0000</pubDate>
+<dc:creator><![CDATA[mara]]></dc:creator>
+<guid isPermaLink="false">https://example.com/?p=116</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[Plain mug, good beans, nothing fancy.]]></excerpt:encoded>
+<wp:post_id>116</wp:post_id>
+<wp:post_date><![CDATA[2026-12-09 07:15:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-09 07:15:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[photo-red-mug]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/skygitIG/wordpress-blog-theme/main/demo/images/red-mug.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[A white mug of milky coffee on a bright red surface]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title><![CDATA[A cup of coffee with latte art on a wooden counter]]></title>
+<link>https://example.com/photo-coffee-counter/</link>
+<pubDate>Wed, 09 Dec 2026 07:15:00 +0000</pubDate>
+<dc:creator><![CDATA[mara]]></dc:creator>
+<guid isPermaLink="false">https://example.com/?p=117</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>117</wp:post_id>
+<wp:post_date><![CDATA[2026-12-09 07:15:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-09 07:15:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[photo-coffee-counter]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/skygitIG/wordpress-blog-theme/main/demo/images/coffee-counter.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[A cup of coffee with latte art on a wooden counter]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title><![CDATA[Better coffee with the gear you already own]]></title>
+<link>https://example.com/better-coffee-with-the-gear-you-already-own/</link>
+<pubDate>Wed, 09 Dec 2026 07:15:00 +0000</pubDate>
+<dc:creator><![CDATA[mara]]></dc:creator>
+<guid isPermaLink="false">https://example.com/?p=118</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>There is a point in every coffee habit where it starts to look like a shopping list. A better grinder, a scale, a kettle with a thin spout. Some of that is lovely, but you can get most of the way there with what is already in the cupboard.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>I spent a month changing one thing at a time and tasting the result. Four changes were clearly worth it. Most of the rest I could not tell apart.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Start with the beans</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Fresh beans matter more than expensive ones. Look for a roast date on the bag, not a best before date, and try to use them within a month. Buy smaller bags more often. Keep them in a closed container in a cupboard, away from the oven.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>If you do not own a grinder, ask the shop to grind the beans for your brewing method. It will still beat a tin that has been open since the summer.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":116,"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="https://raw.githubusercontent.com/skygitIG/wordpress-blog-theme/main/demo/images/red-mug.webp" alt="A white mug of milky coffee on a bright red surface" class="wp-image-116"/><figcaption class="wp-element-caption">Plain mug, good beans, nothing fancy.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Four changes worth making</h2>
+<!-- /wp:heading -->
+
+<!-- wp:list {"ordered":true} -->
+<ol class="wp-block-list"><!-- wp:list-item -->
+<li><strong>Measure once.</strong> Use about two level tablespoons for a normal mug, and adjust from there.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Let the kettle rest.</strong> Wait thirty seconds after it boils before you pour.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Rinse everything.</strong> Old coffee oil is bitter, and it hides in filters and lids.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Watch the clock.</strong> Four minutes for a press, about three for a filter cone.</li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>Do these in order and stop when you are happy. For me, the first two did nearly all the work.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>If it tastes sour, brew it longer or grind it finer. If it tastes bitter, do the opposite. That is most of what there is to know.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Then leave it alone</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>It is easy to keep adjusting forever. Once you have a cup you like, write the numbers on a piece of tape, stick it inside the cupboard door, and stop thinking about it. Morning coffee should be the easy part of the day.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>And if a friend pours you a cup of instant, say thank you and drink it. Good company improves coffee more than any of this.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+<excerpt:encoded><![CDATA[Four small changes that cost almost nothing and make more difference than a new machine.]]></excerpt:encoded>
+<wp:post_id>118</wp:post_id>
+<wp:post_date><![CDATA[2026-12-09 07:15:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-09 07:15:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[better-coffee-with-the-gear-you-already-own]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[post]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="category" nicename="food"><![CDATA[Food]]></category>
+<category domain="post_tag" nicename="coffee"><![CDATA[coffee]]></category>
+<category domain="post_tag" nicename="kitchen-basics"><![CDATA[kitchen basics]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[117]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title><![CDATA[A small vase of white flowers on a table beside a balcony]]></title>
+<link>https://example.com/photo-balcony-table/</link>
+<pubDate>Sat, 05 Dec 2026 20:00:00 +0000</pubDate>
+<dc:creator><![CDATA[mara]]></dc:creator>
+<guid isPermaLink="false">https://example.com/?p=119</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[A chair, some light, and nothing that rings.]]></excerpt:encoded>
+<wp:post_id>119</wp:post_id>
+<wp:post_date><![CDATA[2026-12-05 20:00:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-05 20:00:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[photo-balcony-table]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/skygitIG/wordpress-blog-theme/main/demo/images/balcony-table.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[A small vase of white flowers on a table beside a balcony]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title><![CDATA[An open book on a wooden table]]></title>
+<link>https://example.com/photo-open-book/</link>
+<pubDate>Sat, 05 Dec 2026 20:00:00 +0000</pubDate>
+<dc:creator><![CDATA[mara]]></dc:creator>
+<guid isPermaLink="false">https://example.com/?p=120</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>120</wp:post_id>
+<wp:post_date><![CDATA[2026-12-05 20:00:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-05 20:00:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[photo-open-book]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/skygitIG/wordpress-blog-theme/main/demo/images/open-book.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[An open book on a wooden table]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title><![CDATA[How to protect an hour of reading]]></title>
+<link>https://example.com/how-to-protect-an-hour-of-reading/</link>
+<pubDate>Sat, 05 Dec 2026 20:00:00 +0000</pubDate>
+<dc:creator><![CDATA[mara]]></dc:creator>
+<guid isPermaLink="false">https://example.com/?p=121</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>People who read a lot are often asked how they find the time. The honest answer is that they do not find it. They decide where it goes, and then they are slightly rude about it.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>I read four books in one year and thirty in the next, without any extra free time. The difference was one hour, placed carefully.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Choose the hour first</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Before you choose a book, choose the hour. It should be a time that already exists and that nobody else wants. For me that is nine to ten in the evening. For a friend with small children it is the lunch break, in a parked car. Early mornings work well if you already wake up early and badly if you do not.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Once you have it, keep it at the same time each day. A fixed hour turns into a habit. A floating one turns into a good intention.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":119,"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="https://raw.githubusercontent.com/skygitIG/wordpress-blog-theme/main/demo/images/balcony-table.webp" alt="A small vase of white flowers on a table beside a balcony" class="wp-image-119"/><figcaption class="wp-element-caption">A chair, some light, and nothing that rings.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Make it easy to start</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The first five minutes are the hard part, so remove anything that makes them harder.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Leave the book open where you will sit, not on a shelf.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Put the phone in another room, not face down on the table.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Have the next book ready before you finish this one.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Keep a pencil nearby if you like to mark pages.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>None of this takes willpower at the time, because you did it earlier.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>Give a book fifty pages. After that you are allowed to leave, and you do not owe anyone an explanation.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Read what you like</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>It is tempting to use the hour for books that would look good on a shelf. That works for about a week. Read the crime novel, the cookbook, the history of a lighthouse. A book you look forward to will protect the hour better than any rule.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>You will miss some evenings, and that is fine. Do not read for two hours the next day to make up for it. Just sit down at nine again, find the page, and carry on from where you were.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+<excerpt:encoded><![CDATA[You probably have the time. What is missing is a place to put it and a way to defend it.]]></excerpt:encoded>
+<wp:post_id>121</wp:post_id>
+<wp:post_date><![CDATA[2026-12-05 20:00:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-05 20:00:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[how-to-protect-an-hour-of-reading]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[post]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="category" nicename="productivity"><![CDATA[Productivity]]></category>
+<category domain="post_tag" nicename="reading"><![CDATA[reading]]></category>
+<category domain="post_tag" nicename="habits"><![CDATA[habits]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[120]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title><![CDATA[A computer, tablet, notebook and glasses arranged on a dark desk]]></title>
+<link>https://example.com/photo-dark-desk/</link>
+<pubDate>Wed, 02 Dec 2026 10:40:00 +0000</pubDate>
+<dc:creator><![CDATA[mara]]></dc:creator>
+<guid isPermaLink="false">https://example.com/?p=122</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[Everything worth keeping goes in one folder.]]></excerpt:encoded>
+<wp:post_id>122</wp:post_id>
+<wp:post_date><![CDATA[2026-12-02 10:40:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-02 10:40:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[photo-dark-desk]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/skygitIG/wordpress-blog-theme/main/demo/images/dark-desk.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[A computer, tablet, notebook and glasses arranged on a dark desk]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title><![CDATA[A backup plan you will actually follow]]></title>
+<link>https://example.com/a-backup-plan-you-will-actually-follow/</link>
+<pubDate>Wed, 02 Dec 2026 10:40:00 +0000</pubDate>
+<dc:creator><![CDATA[mara]]></dc:creator>
+<guid isPermaLink="false">https://example.com/?p=123</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Everybody knows they should have a backup, in the way everybody knows they should floss. Then a laptop falls into a bath, and ten years of photographs go with it.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The usual advice is correct but tiring. It has rules with numbers in them and a list of software to compare. What most of us need is a plan so small that we have no excuse to skip it.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Decide what matters</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>You do not have to back up everything. Programs can be installed again. Films can be found again. What you cannot replace is usually small: photographs, letters, work you made yourself, and scans of important papers.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Put those things in one folder. This step takes the longest, and it is the one that makes the rest possible. If your files are in nine places, you will never be sure that the backup is complete.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":122,"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="https://raw.githubusercontent.com/skygitIG/wordpress-blog-theme/main/demo/images/dark-desk.webp" alt="A computer, tablet, notebook and glasses arranged on a dark desk" class="wp-image-122"/><figcaption class="wp-element-caption">Everything worth keeping goes in one folder.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">The two copy plan</h2>
+<!-- /wp:heading -->
+
+<!-- wp:list {"ordered":true} -->
+<ol class="wp-block-list"><!-- wp:list-item -->
+<li>Buy an external drive that is at least twice the size of the folder.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Copy the folder to it on the first Sunday of each month.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Use an online storage service for the second copy, and let it run by itself.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Keep the drive somewhere other than the laptop bag.</li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>The drive protects you from mistakes and broken laptops. The online copy protects you from fire, theft and baths. You need both, because each one fails in a different way.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>A backup you have never opened is only a hope. Restore one file and see what happens.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Test it once a year</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Pick a day you will remember. On that day, open the drive on a different computer and look for one photograph from last spring. If you can find it and open it, you are done for the year. If you cannot, you have just learned that on a quiet afternoon and not in an emergency.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Add the monthly copy to your calendar now, before you close this page. Call it something friendly. Mine is called “future me says thanks”, and so far future me has only needed it twice.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+<excerpt:encoded><![CDATA[Two copies, one of them somewhere else, and a reminder in the calendar. That is the whole plan.]]></excerpt:encoded>
+<wp:post_id>123</wp:post_id>
+<wp:post_date><![CDATA[2026-12-02 10:40:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-12-02 10:40:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[a-backup-plan-you-will-actually-follow]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[post]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="category" nicename="tech"><![CDATA[Tech]]></category>
+<category domain="post_tag" nicename="backups"><![CDATA[backups]]></category>
+<category domain="post_tag" nicename="simple-tools"><![CDATA[simple tools]]></category>
+</item>
+<item>
+<title><![CDATA[Two old yellow trams on a steep city street]]></title>
+<link>https://example.com/photo-yellow-trams/</link>
+<pubDate>Sun, 29 Nov 2026 15:30:00 +0000</pubDate>
+<dc:creator><![CDATA[mara]]></dc:creator>
+<guid isPermaLink="false">https://example.com/?p=124</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[If your legs give up, follow the tram lines downhill.]]></excerpt:encoded>
+<wp:post_id>124</wp:post_id>
+<wp:post_date><![CDATA[2026-11-29 15:30:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-11-29 15:30:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[photo-yellow-trams]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/skygitIG/wordpress-blog-theme/main/demo/images/yellow-trams.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[Two old yellow trams on a steep city street]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title><![CDATA[A narrow cobbled lane between orange and red walls]]></title>
+<link>https://example.com/photo-old-town-lane/</link>
+<pubDate>Sun, 29 Nov 2026 15:30:00 +0000</pubDate>
+<dc:creator><![CDATA[mara]]></dc:creator>
+<guid isPermaLink="false">https://example.com/?p=125</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>125</wp:post_id>
+<wp:post_date><![CDATA[2026-11-29 15:30:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-11-29 15:30:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[photo-old-town-lane]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/skygitIG/wordpress-blog-theme/main/demo/images/old-town-lane.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[A narrow cobbled lane between orange and red walls]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title><![CDATA[Getting lost on purpose in an old town]]></title>
+<link>https://example.com/getting-lost-on-purpose-in-an-old-town/</link>
+<pubDate>Sun, 29 Nov 2026 15:30:00 +0000</pubDate>
+<dc:creator><![CDATA[mara]]></dc:creator>
+<guid isPermaLink="false">https://example.com/?p=126</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Old towns are bad at being efficient. The streets follow goat paths, walls and arguments between neighbours that ended three hundred years ago. You can fight that with a map and a list of sights, or you can agree to be lost for a while.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>I now set aside the first two hours in any old town for walking without a plan. It has become my favourite part of arriving.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">How to get lost safely</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Being lost is only fun when it is optional. Before you set off, find one landmark you can see from a distance, such as a tower or a hill, and note the name of the square nearest to where you are staying. That is enough to get you home. Take some cash, a charged phone that stays in your pocket, and comfortable shoes, because old stones are hard on the feet.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Then choose the narrower street at every corner until something interesting happens.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":124,"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="https://raw.githubusercontent.com/skygitIG/wordpress-blog-theme/main/demo/images/yellow-trams.webp" alt="Two old yellow trams on a steep city street" class="wp-image-124"/><figcaption class="wp-element-caption">If your legs give up, follow the tram lines downhill.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Things to look for</h2>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Laundry and flower pots, which mean that people really live there.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>A bakery with a queue and no sign in another language.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Workshops with the door open.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Steps going up. The view is usually worth it.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Benches in the shade, and whoever is sitting on them.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>You will notice more if you walk slowly enough to be overtaken.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>Turn left when the guidebook turns right, and you will have the street to yourself.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Coming back to the map</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>After two hours, sit down somewhere, order a drink and open the map. Now it means something. You know that the street by the river smells of bread, and that the grand avenue on page one is loud and full of buses. You can choose what to see next because you have an idea of where you are.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Mark the places you found by accident. They are the ones you will tell people about, and with luck you will not be able to give very good directions.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+<excerpt:encoded><![CDATA[Put the map away for two hours. The streets were not planned, so your walk does not need to be either.]]></excerpt:encoded>
+<wp:post_id>126</wp:post_id>
+<wp:post_date><![CDATA[2026-11-29 15:30:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-11-29 15:30:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[getting-lost-on-purpose-in-an-old-town]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[post]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="category" nicename="travel"><![CDATA[Travel]]></category>
+<category domain="post_tag" nicename="walking"><![CDATA[walking]]></category>
+<category domain="post_tag" nicename="cities"><![CDATA[cities]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[125]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title><![CDATA[A bowl of oats with yoghurt and sliced strawberries]]></title>
+<link>https://example.com/photo-strawberry-oats/</link>
+<pubDate>Wed, 25 Nov 2026 06:50:00 +0000</pubDate>
+<dc:creator><![CDATA[mara]]></dc:creator>
+<guid isPermaLink="false">https://example.com/?p=127</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[Oats, yoghurt and the last of the strawberries.]]></excerpt:encoded>
+<wp:post_id>127</wp:post_id>
+<wp:post_date><![CDATA[2026-11-25 06:50:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-11-25 06:50:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[photo-strawberry-oats]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/skygitIG/wordpress-blog-theme/main/demo/images/strawberry-oats.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[A bowl of oats with yoghurt and sliced strawberries]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title><![CDATA[A white cup full of raspberries on a wooden table]]></title>
+<link>https://example.com/photo-raspberries-cup/</link>
+<pubDate>Wed, 25 Nov 2026 06:50:00 +0000</pubDate>
+<dc:creator><![CDATA[mara]]></dc:creator>
+<guid isPermaLink="false">https://example.com/?p=128</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>128</wp:post_id>
+<wp:post_date><![CDATA[2026-11-25 06:50:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-11-25 06:50:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[photo-raspberries-cup]]></wp:post_name>
+<wp:status><![CDATA[inherit]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[attachment]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/skygitIG/wordpress-blog-theme/main/demo/images/raspberries-cup.webp]]></wp:attachment_url>
+<wp:postmeta><wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key><wp:meta_value><![CDATA[A white cup full of raspberries on a wooden table]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title><![CDATA[Breakfast for people who skip breakfast]]></title>
+<link>https://example.com/breakfast-for-people-who-skip-breakfast/</link>
+<pubDate>Wed, 25 Nov 2026 06:50:00 +0000</pubDate>
+<dc:creator><![CDATA[mara]]></dc:creator>
+<guid isPermaLink="false">https://example.com/?p=129</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>I am not a morning person, and I do not trust anyone who wants to talk about eggs before eight. For a long time I skipped breakfast and then ate whatever was near the kettle at eleven. It was usually a biscuit. It was often four.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>What changed was not my mornings. I moved the work to the evening before, when I am awake and in a better mood.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">The jar in the fridge</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Put half a cup of oats in a jar with the same amount of milk and a large spoon of yoghurt. Add a pinch of salt. Close the lid, shake it, and put it in the fridge. By morning it is breakfast. You can eat it cold, standing up, without speaking to anyone.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Fruit goes on top just before you eat, so that it stays fresh. Frozen berries are the exception. Add those the night before and they turn into a kind of sauce.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":127,"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="https://raw.githubusercontent.com/skygitIG/wordpress-blog-theme/main/demo/images/strawberry-oats.webp" alt="A bowl of oats with yoghurt and sliced strawberries" class="wp-image-127"/><figcaption class="wp-element-caption">Oats, yoghurt and the last of the strawberries.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Four versions to try</h2>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li><strong>Berry:</strong> frozen raspberries, honey, a little lemon peel.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Apple pie:</strong> grated apple, cinnamon, a few walnuts.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Chocolate:</strong> cocoa, banana, a spoon of peanut butter.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Savoury:</strong> skip the sweet things and add egg, chives and pepper in the morning.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>Make two jars at once and you are covered until Wednesday.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>The best breakfast is the one that is already made when you open the fridge.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">If you really cannot face it</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Some people are not hungry when they wake up, and that is fine. Take the jar with you. It is just as good at half past ten, and much better than what is in the vending machine.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The point is not to become someone who has a perfect morning. It is to have something decent ready for when you do get hungry. Start with one jar tonight. It takes less time than it took to read this.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+<excerpt:encoded><![CDATA[Five minutes the night before, none in the morning, and something better than a biscuit at eleven.]]></excerpt:encoded>
+<wp:post_id>129</wp:post_id>
+<wp:post_date><![CDATA[2026-11-25 06:50:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-11-25 06:50:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[open]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[breakfast-for-people-who-skip-breakfast]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[post]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="category" nicename="food"><![CDATA[Food]]></category>
+<category domain="post_tag" nicename="breakfast"><![CDATA[breakfast]]></category>
+<category domain="post_tag" nicename="quick-meals"><![CDATA[quick meals]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[128]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title><![CDATA[About]]></title>
+<link>https://example.com/about/</link>
+<pubDate>Fri, 20 Nov 2026 09:00:00 +0000</pubDate>
+<dc:creator><![CDATA[mara]]></dc:creator>
+<guid isPermaLink="false">https://example.com/?p=130</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Papermoss is a small, independent blog about living a little more slowly and paying attention to ordinary things. It covers four topics: productivity, travel, tech and food.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Who writes it</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Mara Ellison writes most of the posts from a kitchen table with a wobbly leg. Mara has been a librarian, a night baker and a very average gardener, and finds all three useful when writing about how people spend their time.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">How the blog works</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>There is one new post every few days. Posts are short enough to read with a cup of coffee, and they are updated when something in them turns out to be wrong. There are no sponsored posts.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>This is demo content for the Papermoss theme. Mara and everybody else mentioned here is fictional.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>130</wp:post_id>
+<wp:post_date><![CDATA[2026-11-20 09:00:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-11-20 09:00:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[about]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>1</wp:menu_order>
+<wp:post_type><![CDATA[page]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+</item>
+<item>
+<title><![CDATA[Contact]]></title>
+<link>https://example.com/contact/</link>
+<pubDate>Fri, 20 Nov 2026 09:00:00 +0000</pubDate>
+<dc:creator><![CDATA[mara]]></dc:creator>
+<guid isPermaLink="false">https://example.com/?p=131</guid>
+<description></description>
+<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Questions, corrections and recommendations for slow train routes are all welcome.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Write to us</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The best way to get in touch is by email at hello@example.com. Messages are read twice a week, and most of them get a reply within a few days.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Suggest a topic</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>If there is something you would like to read about, send one or two sentences about it. Please do not send finished articles, as the blog does not publish guest posts.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>This is demo content. The email address above does not exist.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>131</wp:post_id>
+<wp:post_date><![CDATA[2026-11-20 09:00:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-11-20 09:00:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[contact]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>2</wp:menu_order>
+<wp:post_type><![CDATA[page]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+</item>
+<item>
+<title><![CDATA[]]></title>
+<link>https://example.com/menu-productivity/</link>
+<pubDate>Fri, 20 Nov 2026 09:00:00 +0000</pubDate>
+<dc:creator><![CDATA[mara]]></dc:creator>
+<guid isPermaLink="false">https://example.com/?p=132</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>132</wp:post_id>
+<wp:post_date><![CDATA[2026-11-20 09:00:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-11-20 09:00:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[menu-productivity]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>1</wp:menu_order>
+<wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="nav_menu" nicename="primary"><![CDATA[Primary]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key><wp:meta_value><![CDATA[taxonomy]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key><wp:meta_value><![CDATA[11]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key><wp:meta_value><![CDATA[category]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_target]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_classes]]></wp:meta_key><wp:meta_value><![CDATA[a:1:{i:0;s:0:"";}]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_xfn]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title><![CDATA[]]></title>
+<link>https://example.com/menu-travel/</link>
+<pubDate>Fri, 20 Nov 2026 09:00:00 +0000</pubDate>
+<dc:creator><![CDATA[mara]]></dc:creator>
+<guid isPermaLink="false">https://example.com/?p=133</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>133</wp:post_id>
+<wp:post_date><![CDATA[2026-11-20 09:00:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-11-20 09:00:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[menu-travel]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>2</wp:menu_order>
+<wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="nav_menu" nicename="primary"><![CDATA[Primary]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key><wp:meta_value><![CDATA[taxonomy]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key><wp:meta_value><![CDATA[12]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key><wp:meta_value><![CDATA[category]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_target]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_classes]]></wp:meta_key><wp:meta_value><![CDATA[a:1:{i:0;s:0:"";}]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_xfn]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title><![CDATA[]]></title>
+<link>https://example.com/menu-tech/</link>
+<pubDate>Fri, 20 Nov 2026 09:00:00 +0000</pubDate>
+<dc:creator><![CDATA[mara]]></dc:creator>
+<guid isPermaLink="false">https://example.com/?p=134</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>134</wp:post_id>
+<wp:post_date><![CDATA[2026-11-20 09:00:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-11-20 09:00:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[menu-tech]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>3</wp:menu_order>
+<wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="nav_menu" nicename="primary"><![CDATA[Primary]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key><wp:meta_value><![CDATA[taxonomy]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key><wp:meta_value><![CDATA[13]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key><wp:meta_value><![CDATA[category]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_target]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_classes]]></wp:meta_key><wp:meta_value><![CDATA[a:1:{i:0;s:0:"";}]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_xfn]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title><![CDATA[]]></title>
+<link>https://example.com/menu-food/</link>
+<pubDate>Fri, 20 Nov 2026 09:00:00 +0000</pubDate>
+<dc:creator><![CDATA[mara]]></dc:creator>
+<guid isPermaLink="false">https://example.com/?p=135</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>135</wp:post_id>
+<wp:post_date><![CDATA[2026-11-20 09:00:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-11-20 09:00:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[menu-food]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>4</wp:menu_order>
+<wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="nav_menu" nicename="primary"><![CDATA[Primary]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key><wp:meta_value><![CDATA[taxonomy]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key><wp:meta_value><![CDATA[14]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key><wp:meta_value><![CDATA[category]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_target]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_classes]]></wp:meta_key><wp:meta_value><![CDATA[a:1:{i:0;s:0:"";}]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_xfn]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title><![CDATA[]]></title>
+<link>https://example.com/menu-about/</link>
+<pubDate>Fri, 20 Nov 2026 09:00:00 +0000</pubDate>
+<dc:creator><![CDATA[mara]]></dc:creator>
+<guid isPermaLink="false">https://example.com/?p=136</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>136</wp:post_id>
+<wp:post_date><![CDATA[2026-11-20 09:00:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-11-20 09:00:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[menu-about]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>5</wp:menu_order>
+<wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="nav_menu" nicename="primary"><![CDATA[Primary]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key><wp:meta_value><![CDATA[post_type]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key><wp:meta_value><![CDATA[130]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key><wp:meta_value><![CDATA[page]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_target]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_classes]]></wp:meta_key><wp:meta_value><![CDATA[a:1:{i:0;s:0:"";}]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_xfn]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+</item>
+<item>
+<title><![CDATA[]]></title>
+<link>https://example.com/menu-contact/</link>
+<pubDate>Fri, 20 Nov 2026 09:00:00 +0000</pubDate>
+<dc:creator><![CDATA[mara]]></dc:creator>
+<guid isPermaLink="false">https://example.com/?p=137</guid>
+<description></description>
+<content:encoded><![CDATA[]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>137</wp:post_id>
+<wp:post_date><![CDATA[2026-11-20 09:00:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-11-20 09:00:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[menu-contact]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>0</wp:post_parent>
+<wp:menu_order>6</wp:menu_order>
+<wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+<category domain="nav_menu" nicename="primary"><![CDATA[Primary]]></category>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key><wp:meta_value><![CDATA[post_type]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key><wp:meta_value><![CDATA[131]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key><wp:meta_value><![CDATA[page]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_target]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_classes]]></wp:meta_key><wp:meta_value><![CDATA[a:1:{i:0;s:0:"";}]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_xfn]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+<wp:postmeta><wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key><wp:meta_value><![CDATA[]]></wp:meta_value></wp:postmeta>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,62 @@
+{
+	"$schema": "https://playground.wordpress.net/blueprint-schema.json",
+	"meta": {
+		"title": "Papermoss, a free WordPress blog and magazine theme",
+		"description": "Live demo of the Papermoss block theme with demo posts, pages and a menu.",
+		"author": "skygitIG",
+		"categories": [
+			"Themes",
+			"Blog"
+		]
+	},
+	"landingPage": "/",
+	"preferredVersions": {
+		"php": "8.3",
+		"wp": "latest"
+	},
+	"features": {
+		"networking": true
+	},
+	"login": true,
+	"steps": [
+		{
+			"step": "setSiteOptions",
+			"options": {
+				"blogname": "Papermoss",
+				"blogdescription": "Notes on slower days, good food and simple tools",
+				"permalink_structure": "/%postname%/",
+				"show_on_front": "posts",
+				"posts_per_page": 6
+			}
+		},
+		{
+			"step": "installTheme",
+			"themeData": {
+				"resource": "git:directory",
+				"url": "https://github.com/skygitIG/wordpress-blog-theme",
+				"ref": "main",
+				"refType": "branch",
+				"path": "papermoss"
+			},
+			"options": {
+				"activate": true,
+				"targetFolderName": "papermoss"
+			}
+		},
+		{
+			"step": "runPHP",
+			"code": "<?php require_once '/wordpress/wp-load.php'; foreach ( get_posts( array( 'post_type' => array( 'post', 'page' ), 'post_status' => 'any', 'numberposts' => -1 ) ) as $p ) { wp_delete_post( $p->ID, true ); }"
+		},
+		{
+			"step": "importWxr",
+			"file": {
+				"resource": "url",
+				"url": "https://raw.githubusercontent.com/skygitIG/wordpress-blog-theme/main/demo/demo-content.xml"
+			}
+		},
+		{
+			"step": "runPHP",
+			"code": "<?php\nrequire_once '/wordpress/wp-load.php';\nwp_update_user( array( 'ID' => 1, 'display_name' => 'Mara Ellison', 'nickname' => 'Mara Ellison', 'first_name' => 'Mara', 'last_name' => 'Ellison', 'description' => 'Mara writes about slower days, good food and simple tools, mostly from a kitchen table with a wobbly leg. Former librarian, former night baker, average gardener.' ) );\nforeach ( get_posts( array( 'post_type' => array( 'post', 'page', 'attachment' ), 'post_status' => 'any', 'numberposts' => -1 ) ) as $item ) { wp_update_post( array( 'ID' => $item->ID, 'post_author' => 1 ) ); }\nforeach ( get_posts( array( 'post_type' => 'wp_navigation', 'post_status' => 'any', 'numberposts' => -1 ) ) as $nav ) { wp_delete_post( $nav->ID, true ); }\nflush_rewrite_rules();\nWP_Navigation_Fallback::get_fallback();\n\n// Demo only: the job an SEO plugin does on a real site. The theme leaves this to plugins.\nwp_mkdir_p( WPMU_PLUGIN_DIR );\nfile_put_contents( WPMU_PLUGIN_DIR . '/demo-description.php', \"<?php add_action( 'wp_head', function () { \\$text = is_singular() ? get_the_excerpt() : get_bloginfo( 'description' ); if ( \\$text ) { printf( '<meta name=\\\"description\\\" content=\\\"%s\\\">', esc_attr( \\$text ) ); } } );\" );\n"
+		}
+	]
+}
